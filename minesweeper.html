@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>扫雷游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>💣 扫雷游戏</h1>
+        
+        <div class="control-panel">
+            <div class="difficulty">
+                <label>难度：</label>
+                <select id="difficulty">
+                    <option value="easy">初级 (9×9, 10个雷)</option>
+                    <option value="medium" selected>中级 (16×16, 40个雷)</option>
+                    <option value="hard">高级 (16×30, 99个雷)</option>
+                </select>
+            </div>
+            
+            <button id="restart">重新开始</button>
+        </div>
+        
+        <div class="game-info">
+            <div class="mines-count">
+                <span>剩余地雷：</span>
+                <span id="mines-left">10</span>
+            </div>
+            
+            <div class="timer">
+                <span>时间：</span>
+                <span id="time">0</span>秒
+            </div>
+        </div>
+        
+        <div id="game-status" class="game-status"></div>
+        
+        <div id="game-board" class="game-board"></div>
+    </div>
+    
+    <button class="back-btn" onclick="location.href='index.html'">返回游戏大厅</button>
+    
+    <script src="script.js"></script>
+</body>
+</html>

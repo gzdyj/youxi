@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  game-hub:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: game-hub:latest
+    container_name: game-hub-web
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    networks:
+      - game-network
+
+networks:
+  game-network:
+    driver: bridge

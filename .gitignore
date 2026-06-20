@@ -1,0 +1,24 @@
+# WorkBuddy metadata
+.workbuddy
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp
+tmp/
+temp/
+
+# Docker build output (if any)
+dist/
+build/
